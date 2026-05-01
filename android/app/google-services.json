@@ -1,0 +1,48 @@
+{
+  "project_info": {
+    "project_number": "222541480824",
+    "project_id": "care-connect-ba845",
+    "storage_bucket": "care-connect-ba845.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:222541480824:android:6059569cd31cb337af7e8d",
+        "android_client_info": {
+          "package_name": "com.example.splashscreen"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyA15SzjrIOdZ2zZY_vFoU2pHPl_KSAkwac"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:222541480824:android:3e9be1e7c584f886af7e8d",
+        "android_client_info": {
+          "package_name": "com.example.splashscreen.careconnect"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyA15SzjrIOdZ2zZY_vFoU2pHPl_KSAkwac"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

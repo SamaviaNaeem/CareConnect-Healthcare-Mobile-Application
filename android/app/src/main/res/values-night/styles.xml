@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Theme applied to the Android Window while the Flutter UI initializes -->
+    <style name="LaunchTheme" parent="Theme.AppCompat.Light.NoActionBar">
+        <!-- Show a splash screen on the first activity (and occasionally when the app resumes from the backstack) -->
+        <item name="android:windowBackground">@drawable/launch_background</item>
+    </style>
+
+    <!-- Theme applied to the Flutter Activity when the Flutter UI is displayed -->
+    <style name="NormalTheme" parent="Theme.MaterialComponents.Light.NoActionBar"> <!-- OR Theme.AppCompat.Light.NoActionBar -->
+        <item name="android:windowBackground">?android:colorBackground</item>
+    </style>
+</resources>
+
