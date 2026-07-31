@@ -136,7 +136,6 @@ CareConnect/
 └── README.md
 ```
 
----
 
 ## 🚀 Future Enhancements
 
@@ -149,7 +148,6 @@ CareConnect/
 - Wearable device integration
 - Multi-language support
 
----
 ---
 
 ## 🤝 Support
@@ -171,5 +169,4 @@ I'd be happy to connect and help!
 **Samavia Naeem**
 
 
----
 
