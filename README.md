@@ -172,4 +172,3 @@ I'd be happy to connect and help!
 
 ---
 
-⭐ If you found this project helpful, consider giving it a **Star** on GitHub.
