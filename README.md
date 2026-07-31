@@ -150,6 +150,20 @@ CareConnect/
 - Multi-language support
 
 ---
+---
+
+## 🤝 Support
+
+If you found this project helpful or would like to use it as a reference for learning, feel free to give this repository a ⭐.
+
+If you have any questions, suggestions, or would like assistance with implementing a similar project, feel free to reach out.
+
+📧 **Email:** samavia421@gmail.com
+💼 **LinkedIn:** https://www.linkedin.com/in/samavianaeem/
+
+I'd be happy to connect and help!
+
+---
 
 ## 👩‍💻 Author
 
